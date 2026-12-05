@@ -16,7 +16,7 @@ app.use((req, res, next) => {
   next();
 });
 
-// Static file middleware: serves lesson images or returns a 404 error if not found
+// Static file middleware: serves lesson subject icons from /images or returns 404
 app.use("/images", (req, res, next) => {
   const filePath = path.join(__dirname, "images", req.url);
   fs.access(filePath, fs.constants.F_OK, (err) => {
