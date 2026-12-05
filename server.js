@@ -36,7 +36,7 @@ async function startServer() {
     db = client.db("afterschool");
     console.log("Connected to MongoDB Atlas successfully!");
 
-    // GET /lessons: retrieve all lessons
+   // GET /lessons: fetch all available after-school lessons from MongoDB collection 
     app.get("/lessons", async (req, res) => {
       try {
         const lessons = await db.collection("lessons").find({}).toArray();
