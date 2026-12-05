@@ -26,7 +26,7 @@ app.use("/images", (req, res, next) => {
     express.static(path.join(__dirname, "images"))(req, res, next);
   });
 });
-
+// Initialize MongoDB Atlas client connection using environment URI
 const client = new MongoClient(process.env.MONGODB_URI);
 let db;
 
