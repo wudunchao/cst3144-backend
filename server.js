@@ -46,7 +46,7 @@ async function startServer() {
       }
     });
 
-    // POST /orders: save a new order
+    // POST /orders: validate and insert a new student booking order into MongoDB
     app.post("/orders", async (req, res) => {
       try {
         const order = req.body;
