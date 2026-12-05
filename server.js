@@ -9,7 +9,7 @@ const app = express();
 app.use(cors());
 app.use(express.json());
 
-// Logger middleware: outputs all incoming requests to the console
+// Logger middleware: records timestamp, HTTP method, request URL, and client IP
 app.use((req, res, next) => {
   const timestamp = new Date().toISOString();
   console.log(`[${timestamp}] ${req.method} ${req.url} - IP: ${req.ip}`);
