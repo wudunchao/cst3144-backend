@@ -57,7 +57,7 @@ async function startServer() {
       }
     });
 
-    // PUT /lessons/:id: update any attribute of a lesson
+    // PUT /lessons/:id: update lesson attributes (such as remaining spaces) in MongoDB
     app.put("/lessons/:id", async (req, res) => {
       try {
         const lessonId = req.params.id;
